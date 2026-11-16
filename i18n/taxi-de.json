@@ -45,8 +45,9 @@
         "id": "retention",
         "title": "Aufbewahrung und Löschung",
         "paragraphs": [
-          "Die freigegebene Frist für die Löschung gewöhnlicher Kontodaten beträgt 30 Tage nach Prüfung der Kontoinhaberschaft. Die Aufbewahrungsfrist für Rechnungen und Finanzbelege wird gesondert bestätigt. Das Ausführungsverfahren und die endgültige Erklärung werden noch vor der Veröffentlichung vorbereitet.",
-          "Konto- und Fahrtdaten werden im PREJ-Dienst gespeichert. Die endgültigen Fristen für Verlauf, Fahrerdokumente, Belege, Protokolle und Sicherungskopien sind in diesem Entwurf noch nicht freigegeben.",
+          "Die freigegebene Frist für die Löschung gewöhnlicher Kontodaten beträgt 30 Tage nach Prüfung der Kontoinhaberschaft. Gesetzlich aufzubewahrende Finanzunterlagen sind von dieser Löschung ausgenommen. Das Ausführungsverfahren und die endgültige Erklärung werden noch vor der Veröffentlichung vorbereitet.",
+          "Im Kosovo sind Steuerunterlagen mindestens 6 Jahre nach Ende des betreffenden Steuerzeitraums aufzubewahren (Gesetz 08/L-257, Artikel 6). Bei Rechnungen und Belegen nach dem Mehrwertsteuerrecht beginnt die 6-jährige Frist am 1. Januar nach dem Jahr des Steuertatbestands (Gesetz 05/L-037, Artikel 56). Journale, Hauptbücher und unterstützende Geschäftsbücher sind mindestens 10 Jahre ab dem letzten Tag des Geschäftsjahres aufzubewahren (Gesetz 06/L-032, Artikel 20). Für Unterlagen zu elektronischen Dienstleistungen gilt eine Mindestfrist von 10 Jahren, sofern diese Einordnung zutrifft (Gesetz 08/L-257, Artikel 6).",
+          "Die Frist richtet sich nach der Dokumentart und der jeweiligen Pflicht, bei eingeschränktem Zugang. Sie verlangt keine Aufbewahrung des gesamten Profils oder GPS-Verlaufs für 6 oder 10 Jahre. Fristen für nichtfinanzielle Verläufe, Fahrerunterlagen, Sicherheitsprotokolle und Sicherungskopien werden noch vorbereitet.",
           "Die Kontolöschung muss zugehörige Daten einschließen, für die kein dokumentierter Aufbewahrungsgrund mehr besteht. Ausnahmen für Finanzunterlagen, Sicherheit oder gesetzliche Pflichten benötigen einen Zweck, eine Frist und eingeschränkten Zugang. Die bloße Sperrung der Anmeldung ist keine Löschung."
         ]
       },
@@ -76,9 +77,9 @@
         "id": "next-steps",
         "title": "So geht es weiter",
         "paragraphs": [
-          "Die freigegebene Frist für die Löschung gewöhnlicher Kontodaten beträgt 30 Tage nach Prüfung der Kontoinhaberschaft. Die Aufbewahrungsfrist für Rechnungen und Finanzbelege wird gesondert bestätigt. Das Ausführungsverfahren und die endgültige Erklärung werden noch vor der Veröffentlichung vorbereitet.",
+          "Die freigegebene Frist für die Löschung gewöhnlicher Kontodaten beträgt 30 Tage nach Prüfung der Kontoinhaberschaft. Gesetzlich aufzubewahrende Finanzunterlagen sind von dieser Löschung ausgenommen. Das Ausführungsverfahren und die endgültige Erklärung werden noch vor der Veröffentlichung vorbereitet.",
           "PREJ SH.P.K. prüft die Anfrage und die Kontoinhaberschaft, bevor Maßnahmen erfolgen. Die zu löschenden Daten und Unterlagen, die aus einem dokumentierten Grund aufbewahrt werden müssen, werden geklärt. Eine Antwort oder gesperrte Anmeldung bestätigt noch keine abgeschlossene Löschung.",
-          "Das Profil, Gerätekennungen und zugehörige Kontodaten werden bei der Anfrage geprüft. Für Belege und Finanzunterlagen können gesonderte Aufbewahrungspflichten gelten. Endgültige Fristen und das Ausführungsverfahren werden vor der Veröffentlichung noch vorbereitet; siehe den Datenschutzentwurf. Diese Seite führt keine automatische Löschung aus."
+          "Das Profil, Gerätekennungen und zugehörige Daten werden auf Löschung geprüft. Gesetzlich erforderliche Rechnungen und Unterlagen bleiben für die auf ihre Kategorie anwendbaren Fristen von 6 oder 10 Jahren bei eingeschränktem Zugang erhalten. Die Ausnahme von der Löschung wegen einer gesetzlichen Pflicht steht in Gesetz 06/L-082, Artikel 16(3.2). Beginn und Bedingungen dieser Fristen erläutert der Datenschutzentwurf. Diese Seite führt keine automatische Löschung aus."
         ]
       },
       {

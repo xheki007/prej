@@ -45,8 +45,9 @@
         "id": "retention",
         "title": "Retention and deletion",
         "paragraphs": [
-          "The approved period for deleting ordinary account data is 30 days after account ownership is verified. The retention period for invoices and financial receipts will be confirmed separately. The execution procedure and final policy are still being prepared before release.",
-          "Account and trip data are stored in the PREJ service. Final periods for history, driver documents, receipts, logs and backups have not yet been approved in this draft.",
+          "The approved period for deleting ordinary account data is 30 days after account ownership is verified. Financial documents that must be retained by law are excluded from that deletion. The execution procedure and final policy are still being prepared before release.",
+          "In Kosovo, tax records must be kept for at least 6 years after the end of the relevant tax period (Law 08/L-257, Article 6). For VAT invoices and receipts, the 6-year period starts on 1 January after the year of the taxable event (Law 05/L-037, Article 56). Journals, general ledgers and supporting accounting books must be kept for at least 10 years from the last day of the financial year (Law 06/L-032, Article 20). Records relating to electronic services have a minimum 10-year period where that classification applies (Law 08/L-257, Article 6).",
+          "The period follows the document category and applicable obligation, with restricted access; it does not require keeping the entire profile or GPS history for 6 or 10 years. Periods for non-financial history, driver documents, security logs and backups are still being prepared.",
           "Account deletion must include associated data that no longer has a documented reason for retention. Any exception for financial records, security or legal obligations must have a purpose, retention period and restricted access; disabling sign-in alone is not deletion."
         ]
       },
@@ -76,9 +77,9 @@
         "id": "next-steps",
         "title": "What happens next",
         "paragraphs": [
-          "The approved period for deleting ordinary account data is 30 days after account ownership is verified. The retention period for invoices and financial receipts will be confirmed separately. The execution procedure and final policy are still being prepared before release.",
+          "The approved period for deleting ordinary account data is 30 days after account ownership is verified. Financial documents that must be retained by law are excluded from that deletion. The execution procedure and final policy are still being prepared before release.",
           "PREJ SH.P.K. reviews the request and verifies account ownership before taking action. The data to be deleted and any records that must be retained for a documented reason will be clarified. A reply or disabled sign-in is not confirmation that deletion has been completed.",
-          "Your profile, device identifiers and associated account data are included in the request review. Receipts and financial records may have separate retention requirements. Final periods and the execution procedure are still being prepared before release; see the privacy draft. This page does not perform automatic deletion."
+          "The profile, device identifiers and associated data are reviewed for deletion. Required invoices and records are retained for the statutory 6- or 10-year periods applicable to their category, with restricted access. The exception to erasure for a legal obligation is provided by Law 06/L-082, Article 16(3.2). See the privacy draft for the start and conditions of these periods. This page does not perform automatic deletion."
         ]
       },
       {

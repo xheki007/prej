@@ -45,8 +45,9 @@
         "id": "retention",
         "title": "Ruajtja dhe fshirja",
         "paragraphs": [
-          "Afati i miratuar për fshirjen e të dhënave të zakonshme të llogarisë është 30 ditë pas verifikimit të pronësisë. Afati i ruajtjes së faturave dhe dëftesave financiare do të konfirmohet veçmas. Procedura e zbatimit dhe politika përfundimtare mbeten në përgatitje para publikimit.",
-          "Të dhënat e llogarisë dhe udhëtimeve ruhen në shërbimin PREJ. Periudhat përfundimtare për historikun, dokumentet e shoferit, dëftesat, regjistrat dhe kopjet rezervë nuk janë miratuar ende në këtë draft.",
+          "Afati i miratuar për fshirjen e të dhënave të zakonshme të llogarisë është 30 ditë pas verifikimit të pronësisë. Dokumentet financiare që ligji kërkon të ruhen përjashtohen nga kjo fshirje. Procedura e zbatimit dhe politika përfundimtare mbeten në përgatitje para publikimit.",
+          "Në Kosovë, regjistrat tatimorë ruhen së paku 6 vjet pas përfundimit të periudhës tatimore përkatëse (Ligji 08/L-257, neni 6). Për faturat dhe kuponët sipas TVSH-së, periudha 6-vjeçare fillon më 1 janar pas vitit të momentit tatimor (Ligji 05/L-037, neni 56). Ditari, libri kryesor dhe librat mbështetës ruhen së paku 10 vjet nga dita e fundit e vitit financiar (Ligji 06/L-032, neni 20). Regjistrat e shërbimeve elektronike kanë afat minimal 10 vjet kur ky klasifikim zbatohet (Ligji 08/L-257, neni 6).",
+          "Afati zbatohet sipas llojit të dokumentit dhe detyrimit përkatës, me qasje të kufizuar; nuk kërkon ruajtjen e gjithë profilit ose historikut GPS për 6 apo 10 vjet. Periudhat për historikun jo financiar, dokumentet e shoferit, regjistrat e sigurisë dhe kopjet rezervë janë ende në përgatitje.",
           "Fshirja e llogarisë duhet të përfshijë të dhënat e lidhura që nuk kanë më arsye të dokumentuar ruajtjeje. Çdo përjashtim për dokumente financiare, siguri ose detyrim ligjor duhet të ketë qëllim, afat dhe qasje të kufizuar; çaktivizimi i hyrjes nuk mjafton si fshirje."
         ]
       },
@@ -76,9 +77,9 @@
         "id": "next-steps",
         "title": "Çfarë ndodh pas kërkesës",
         "paragraphs": [
-          "Afati i miratuar për fshirjen e të dhënave të zakonshme të llogarisë është 30 ditë pas verifikimit të pronësisë. Afati i ruajtjes së faturave dhe dëftesave financiare do të konfirmohet veçmas. Procedura e zbatimit dhe politika përfundimtare mbeten në përgatitje para publikimit.",
+          "Afati i miratuar për fshirjen e të dhënave të zakonshme të llogarisë është 30 ditë pas verifikimit të pronësisë. Dokumentet financiare që ligji kërkon të ruhen përjashtohen nga kjo fshirje. Procedura e zbatimit dhe politika përfundimtare mbeten në përgatitje para publikimit.",
           "PREJ SH.P.K. e shqyrton kërkesën dhe verifikon pronësinë e llogarisë para çdo veprimi. Do të sqarohen të dhënat që duhen fshirë dhe çdo dokument që duhet mbajtur për një arsye të dokumentuar. Një përgjigje ose çaktivizim i hyrjes nuk është konfirmim i përfundimit të fshirjes.",
-          "Profili, identifikuesit e pajisjes dhe të dhënat e lidhura me llogarinë përfshihen në shqyrtimin e kërkesës. Dëftesat dhe dokumentet financiare mund të kenë kërkesa të veçanta ruajtjeje. Afatet përfundimtare dhe procedura e zbatimit janë ende në përgatitje para publikimit; shih draftin e privatësisë. Kjo faqe nuk kryen fshirje automatike."
+          "Profili, identifikuesit e pajisjes dhe të dhënat e lidhura shqyrtohen për fshirje. Faturat dhe regjistrat e detyrueshëm ruhen sipas afateve ligjore 6- ose 10-vjeçare që zbatohen për kategorinë, me qasje të kufizuar. Përjashtimi nga fshirja për detyrim ligjor parashikohet në Ligjin 06/L-082, neni 16(3.2). Shih draftin e privatësisë për fillimin dhe kushtet e afateve. Kjo faqe nuk kryen fshirje automatike."
         ]
       },
       {
