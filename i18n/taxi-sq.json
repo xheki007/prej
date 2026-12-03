@@ -2,61 +2,152 @@
   "ui": {
     "skip": "Kalo te përmbajtja",
     "languages": "Gjuha",
-    "pages": "Ndihma për aplikacionet",
-    "contact": "Kontakti për aplikacionet dhe privatësinë",
+    "pages": "Informacion për aplikacionet",
+    "contact": "Kontakt për aplikacionet dhe privatësinë",
     "company": "Faqja e kompanisë",
     "updated": "Përditësuar"
   },
   "privacy": {
     "nav": "Privatësia",
-    "title": "Privatësia e aplikacioneve PREJ",
-    "intro": "Si përdorin të dhënat PREJ Taxi për pasagjerë dhe PREJ Driver për shoferë, të ofruara nga PREJ SH.P.K.",
-    "draftTitle": "Draft për shqyrtim para publikimit",
-    "draftText": "Ky dokument përshkruan funksionet e verifikuara gjatë zhvillimit. Afatet përfundimtare të ruajtjes, procedura e fshirjes dhe lista e shërbimeve të prodhimit janë në verifikim. Nuk është ende politika përfundimtare për publikimin në Google Play.",
+    "title": "Politika e privatësisë",
+    "intro": "Si i përdor PREJ SH.P.K. të dhënat personale për PREJ Taxi Rider dhe PREJ Taxi Driver.",
     "sections": [
       {
-        "id": "data",
-        "title": "Të dhënat që përdor shërbimi",
+        "id": "controller",
+        "title": "Kush është përgjegjës",
         "paragraphs": [
-          "Llogaria përdor numrin e telefonit, emrin e shfaqur dhe identifikuesin e llogarisë. Verifikimi i hyrjes dhe sesionet e pajisjes ndihmojnë në mbrojtjen e qasjes.",
-          "Shërbimet e hartës dhe njoftimeve mund të përpunojnë edhe të dhëna teknike: adresën IP, informacion për pajisjen, diagnostikë, identifikues të hartës ose instalimit dhe ndërveprime me hartën. Inventari i versionit final duhet të përfshijë këto të dhëna, edhe kur nuk përdoret një shërbim i veçantë analitikash.",
-          "Për një udhëtim përpunohen pika e nisjes, destinacioni, koha, shoferi i caktuar, statusi, tarifa, pagesa dhe dëftesa. Kur plotëson profilin e faturimit, përpunohen edhe të dhënat që jep për atë profil.",
-          "Për shoferët, shërbimi mund të përpunojë aplikimin, dokumentet e dorëzuara për verifikim, automjetin dhe lidhjen me flotën. Të dhënat e pajisjes, identifikuesi i instalimit, token-i i njoftimeve dhe regjistrat e sigurisë përdoren për funksionimin e shërbimit. Lista përfundimtare varet nga funksionet e aktivizuara në versionin e publikuar."
+          "PREJ SH.P.K., Mitrovicë, Kosovë, është përgjegjëse për të dhënat personale që përpunon për funksionimin e këtyre aplikacioneve. Na kontakto në ferizixhevdet@gmail.com. Kjo politikë zbatohet nga publikimi i saj për PREJ Taxi Rider (com.prejtaxi.rider) dhe PREJ Taxi Driver (com.prejtaxi.driver).",
+          "Kompania e taksive ose shoferi mund të përpunojë gjithashtu informacion për ofrimin e transportit dhe detyrimet e veta ligjore. Ofruesi i transportit i treguar për udhëtimin dallohet nga PREJ si ofrues i aplikacionit."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Informacioni që përdorim",
+        "paragraphs": [
+          "Të dhënat e llogarisë përfshijnë numrin e telefonit, emrin, identifikuesit e llogarisë dhe pajisjes, regjistrimet e verifikimit të hyrjes dhe sesionet aktive. Adresa e emailit përdoret kur na e jep. Regjistrimet e sigurisë mund të përfshijnë adresën IP, informacionin e pajisjes, kohën e kërkesave dhe veprimet që prekin llogarinë.",
+          "Të dhënat e udhëtimit përfshijnë nisjen, destinacionin dhe ndalesat, koordinatat dhe adresat, kohët, shoferin dhe automjetin e caktuar, statusin, tarifën, gjendjen e pagesës me para në dorë dhe dëftesat. Rezervimet për një person tjetër mund të përfshijnë emrin, kontaktin dhe shënimet e nevojshme të pasagjerit, të dhëna nga ti ose një operator i autorizuar.",
+          "Të dhënat e shoferit përfshijnë aplikimet, dokumentet që dorëzon për verifikim, automjetin, anëtarësimin në flotë dhe sesionet e punës. Njoftimet përdorin identifikues pajisjeje dhe instalimi, token-a njoftimesh dhe regjistrime dorëzimi. Kërkesat për ndihmë përfshijnë informacionin dhe bashkëngjitjet që zgjedh të dërgosh; përfshi vetëm çfarë duhet dhe shmang hollësitë private të personave të tjerë.",
+          "Shërbimet e hartave dhe njoftimeve përpunojnë edhe informacion teknik, si adresat IP, metadata të pajisjes, diagnostikë, identifikues instalimi dhe ndërveprime me hartën. Ofruesit dhe rolet e tyre përshkruhen më poshtë."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Qëllimet dhe baza ligjore",
+        "paragraphs": [
+          "Përdorim verifikimin e llogarisë, të dhënat e rezervimit dhe udhëtimit, si dhe vendndodhjen e nevojshme për një shofer online ose udhëtim, për shërbimet që kërkon ose për hapat që kërkon para ofrimit të tyre. Ky përpunim është i nevojshëm për marrëdhënien e shërbimit, jo pëlqim i përgjithshëm për përdorime të palidhura.",
+          "Përdorim regjistrime të kufizuara sigurie dhe ndihme për interesat tona legjitime në mbrojtjen e llogarive, parandalimin e mashtrimit dhe abuzimit, hetimin e defekteve dhe zgjidhjen e problemeve, duke marrë parasysh të drejtat e tua. Regjistrat financiarë që kërkon ligji tatimor dhe kontabël përpunohen për përmbushjen e atyre detyrimeve ligjore.",
+          "Kur një funksion opsional mbështetet në pëlqim, mund ta tërheqësh pa prekur ligjshmërinë e përpunimit të mëparshëm. Lejet e pajisjes kontrollojnë qasjen te vendndodhja dhe njoftimet; refuzimi ose tërheqja mund të pengojë funksionet që varen prej tyre. Në Rider mund të zgjedhësh adresën e nisjes manualisht. Disponueshmëria e shoferit dhe ndjekja e udhëtimit kërkojnë vendndodhjen.",
+          "Nuk e përdorim vendndodhjen e udhëtimit për reklama. Caktimi i udhëtimeve dhe llogaritja e tarifës përdorin rregulla shërbimi; na kontakto për shpjegim ose shqyrtim nga një person të një rezultati që të prek."
         ]
       },
       {
         "id": "location",
-        "title": "Vendndodhja dhe lejet",
+        "title": "Vendndodhja në Rider dhe Driver",
         "paragraphs": [
-          "PREJ Taxi përdor vendndodhjen gjatë përdorimit, kur e lejon, për të vendosur pikën e marrjes. Adresën mund ta zgjedhësh edhe manualisht. Aplikacioni i pasagjerit nuk ka nevojë për ndjekjen e vendndodhjes në sfond.",
-          "PREJ Driver përdor vendndodhjen për ofertat pranë shoferit, caktimin e udhëtimit dhe përditësimin e mbërritjes. Me leje të veçantë, vendndodhja mund të dërgohet edhe kur aplikacioni është në sfond ose i mbyllur, gjatë gjendjes online ose udhëtimit aktiv. Sjellja dhe ndërprerja e gjurmimit kontrollohen në testet e versionit final.",
-          "Lejet e vendndodhjes dhe njoftimeve mund t'i menaxhosh në cilësimet e pajisjes. Refuzimi i tyre kufizon funksionet që varen nga ato leje. Çinstalimi i aplikacionit nuk e fshin llogarinë ose historikun në server."
+          "PREJ Taxi Rider përdor vendndodhjen me lejen tënde gjatë përdorimit të aplikacionit, për të ndihmuar zgjedhjen e nisjes dhe shfaqjen e hartës. Rider nuk kërkon ndjekje të vendndodhjes në sfond. Mund të shkruash adresën vetë.",
+          "PREJ Taxi Driver dërgon vendndodhjen kur je online ose në udhëtim, për ofertat pranë teje, caktimin e taksisë, përditësimet e mbërritjes dhe ndjekjen e udhëtimit. Me lejen e nevojshme për sfondin, kjo mund të vazhdojë kur aplikacioni është në sfond, i mbyllur ose ekrani është fikur. PREJ dhe operatori i autorizuar i taksisë e përdorin këtë informacion; pasagjeri merr vendndodhjen e nevojshme për të ndjekur udhëtimin e caktuar.",
+          "Dil offline ose përfundo turnin për të ndalur ndarjen e vendndodhjes për atë turn. Vetëm largimi nga ekrani nuk është njësoj si dalja offline. Cilësimet e pajisjes, lidhja dhe kufizimet e baterisë mund të ndikojnë te përditësimet. Lejet e vendndodhjes dhe njoftimeve menaxhohen në cilësimet e pajisjes.",
+          "Çinstalimi i aplikacionit nuk fshin llogarinë e përbashkët PREJ ose informacionin e ruajtur nga shërbimi. Përdor mundësitë për fshirje më poshtë."
         ]
       },
       {
         "id": "sharing",
-        "title": "Kush i merr të dhënat",
+        "title": "Kush merr informacion",
         "paragraphs": [
-          "Pasagjeri dhe shoferi shohin informacionin e nevojshëm për udhëtimin e tyre. Personat e autorizuar të operatorit ose flotës kanë qasje sipas rolit për caktimin e udhëtimeve, mbështetjen dhe administrimin.",
-          "Shërbimet teknike për hostim, harta, verifikim me mesazh dhe njoftime mund të përpunojnë të dhëna për të ofruar funksionet përkatëse. Inventari i ofruesve dhe konfigurimi i prodhimit duhet të konfirmohen para publikimit. Kodi përfshin Google Maps, Expo Notifications dhe mbështetje për Twilio Verify; kjo nuk provon vetvetiu se secili është aktiv në prodhim."
+          "Pasagjerët, shoferët e caktuar dhe personeli i autorizuar i flotës ose operatorit marrin informacionin e nevojshëm për rolin e tyre në rezervim, caktim, transport, ndihmë dhe administrim. Qasja kufizohet sipas rolit. Mund të japim regjistrimet e nevojshme kur e kërkon ligji ose për një pretendim ligjor të caktuar.",
+          "Google Maps shfaq hartat. Google Places, Geocoding dhe Routes përpunojnë kërkimet e adresave, identifikuesit e vendeve dhe koordinatat për gjetjen e vendeve, pamjen e itinerarit dhe vlerësimin e mbërritjes. Google mund të përpunojë edhe metadata pajisjeje, adresa IP, diagnostikë, identifikues dhe ndërveprime me hartën. Motori OSRM për vlerësimin e itinerarit të tarifës punon në infrastrukturën e PREJ dhe përdor të dhëna OpenStreetMap.",
+          "Twilio Verify përpunon numrin e telefonit dhe kërkesat e kontrollet e verifikimit me SMS. Expo Push dhe Google Firebase Cloud Messaging dërgojnë njoftimet Android me identifikues njoftimi ose instalimi, përmbajtje mesazhi dhe referenca përkatëse të llogarisë, ngjarjes ose udhëtimit. Çaktivizimi i një token-i në PREJ nuk është vetvetiu konfirmim se ofruesi ka fshirë regjistrimet e tij.",
+          "PREJ administron databazën dhe kopjet rezervë në hostin e vet. Trafiku i API-së kalon përmes ngrok, i cili mund të përpunojë informacionin e lidhjes dhe të dhënat e kërkesës që duhen për përcjelljen e saj. GitHub Pages shërben këto faqe publike dhe merr të dhëna të zakonshme të lidhjes web. Kur na dërgon email, Google Gmail përpunon mesazhin dhe bashkëngjitjet për dorëzimin dhe ruajtjen e korrespondencës."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Ofrues jashtë Kosovës",
+        "paragraphs": [
+          "Ofruesit ndërkombëtarë mund të përpunojnë informacion jashtë Kosovës. Praktikat e tyre të ruajtjes dhe vendndodhjet nuk janë të gjitha njësoj me ato të PREJ. Përpunimi ndërkufitar duhet të përmbushë kërkesat ligjore të zbatueshme; mund t’i kërkosh PREJ informacion për marrësit, vendndodhjet dhe garancitë që zbatohen për të dhënat e tua.",
+          "Më poshtë gjenden njoftimet e privatësisë të ofruesve. Ato nuk zëvendësojnë përgjegjësinë e PREJ për t’iu përgjigjur kërkesës tënde dhe kjo politikë nuk premton se fshirja e llogarisë PREJ largon menjëherë çdo kopje te ofruesit."
+        ],
+        "links": [
+          {
+            "label": "Privatësia e Google",
+            "url": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "Privatësia e Twilio",
+            "url": "https://www.twilio.com/en-us/legal/privacy"
+          },
+          {
+            "label": "Privatësia e Expo",
+            "url": "https://expo.dev/privacy"
+          },
+          {
+            "label": "Privatësia dhe siguria e Firebase",
+            "url": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "label": "ngrok — kushtet e përpunimit të të dhënave",
+            "url": "https://ngrok.com/dpa"
+          },
+          {
+            "label": "Privatësia e GitHub",
+            "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          },
+          {
+            "label": "Twilio — shtesa për mbrojtjen e të dhënave",
+            "url": "https://www.twilio.com/en-us/legal/data-protection-addendum"
+          }
         ]
       },
       {
         "id": "retention",
-        "title": "Ruajtja dhe fshirja",
+        "title": "Sa kohë ruhet informacioni",
         "paragraphs": [
-          "Afati i miratuar për fshirjen e të dhënave të zakonshme të llogarisë është 30 ditë pas verifikimit të pronësisë. Dokumentet financiare që ligji kërkon të ruhen përjashtohen nga kjo fshirje. Procedura e zbatimit dhe politika përfundimtare mbeten në përgatitje para publikimit.",
-          "Në Kosovë, regjistrat tatimorë ruhen së paku 6 vjet pas përfundimit të periudhës tatimore përkatëse (Ligji 08/L-257, neni 6). Për faturat dhe kuponët sipas TVSH-së, periudha 6-vjeçare fillon më 1 janar pas vitit të momentit tatimor (Ligji 05/L-037, neni 56). Ditari, libri kryesor dhe librat mbështetës ruhen së paku 10 vjet nga dita e fundit e vitit financiar (Ligji 06/L-032, neni 20). Regjistrat e shërbimeve elektronike kanë afat minimal 10 vjet kur ky klasifikim zbatohet (Ligji 08/L-257, neni 6).",
-          "Afati zbatohet sipas llojit të dokumentit dhe detyrimit përkatës, me qasje të kufizuar; nuk kërkon ruajtjen e gjithë profilit ose historikut GPS për 6 apo 10 vjet. Periudhat për historikun jo financiar, dokumentet e shoferit, regjistrat e sigurisë dhe kopjet rezervë janë ende në përgatitje.",
-          "Fshirja e llogarisë duhet të përfshijë të dhënat e lidhura që nuk kanë më arsye të dokumentuar ruajtjeje. Çdo përjashtim për dokumente financiare, siguri ose detyrim ligjor duhet të ketë qëllim, afat dhe qasje të kufizuar; çaktivizimi i hyrjes nuk mjafton si fshirje."
+          "I ruajmë të dhënat e zakonshme të llogarisë, udhëtimit dhe shoferit sa duhen për shërbimin, verifikimin e të drejtës së përdorimit ose zgjidhjen e një çështjeje të caktuar ndihme apo sigurie. Kur nuk duhen më, trajtohen për fshirje ose anonimizim. Regjistrimet e sigurisë dhe dokumentet e shoferit vlerësohen sipas qëllimit dhe detyrimit ligjor përkatës; nuk janë të gjitha regjistra financiarë.",
+          "Për një kërkesë të verifikuar për fshirje, objektivi ynë operacional është fshirja e të dhënave të zakonshme pa vonesë të panevojshme dhe brenda 30 ditëve pas verifikimit. Regjistrat financiarë të detyrueshëm dhe një ndalim i dokumentuar i fshirjes për arsye ligjore mund të përjashtohen. Shpjegojmë çfarë mbetet, pse dhe për sa kohë. Ky objektiv nuk shtyn afatin ligjor të përgjigjes më poshtë.",
+          "Regjistrat tatimorë në Kosovë ruhen së paku 6 vjet pas periudhës tatimore përkatëse. Për faturat dhe kuponët sipas TVSH-së, afati 6-vjeçar fillon më 1 janar pas vitit të momentit tatimor. Ditari, libri kryesor dhe librat mbështetës kontabël kanë minimum 10 vjet nga dita e fundit e vitit financiar. Regjistrat e shërbimeve elektronike kanë afat 10-vjeçar vetëm kur zbatohet ai klasifikim. Marrja elektronike e një dëftese taksie nuk e bën vetvetiu transportin shërbim elektronik.",
+          "Ruajtja ndjek kategorinë reale të dokumentit dhe detyrimin përkatës, me qasje të kufizuar për qëllimin ligjor. Një faturë nuk është arsye për të mbajtur gjithë profilin ose historikun e papërpunuar GPS për 6 ose 10 vjet. Pretendime të caktuara ligjore mund të kërkojnë ruajtjen e regjistrimeve përkatëse gjatë trajtimit të tyre.",
+          "Kopjet rezervë dhe sistemet e ofruesve mund të mbajnë kopje pas largimit nga sistemet aktive. Ato kërkojnë trajtim të veçantë; fshirja e llogarisë nuk premton largim të menjëhershëm nga çdo arkiv. Mund të kërkosh kriteret e ruajtjes dhe rezultatin për të dhënat e tua."
+        ],
+        "links": [
+          {
+            "label": "Ligji 08/L-257 — administrimi i procedurave tatimore",
+            "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=85269"
+          },
+          {
+            "label": "Ligji 05/L-037 — tatimi mbi vlerën e shtuar",
+            "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=11015"
+          },
+          {
+            "label": "Ligji 06/L-032 — kontabiliteti dhe raportimi financiar",
+            "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=16268"
+          }
+        ]
+      },
+      {
+        "id": "request-deadline",
+        "title": "Afati i përgjigjes",
+        "paragraphs": [
+          "Të informojmë për veprimin mbi kërkesën pa vonesë të panevojshme dhe brenda një muaji kalendarik nga marrja e saj. Verifikimi i identitetit nuk e rinis këtë afat. Objektivi operacional i veçantë për fshirjen është 30 ditë pas verifikimit.",
+          "Kur kompleksiteti ose numri i kërkesave e justifikon, afati i përgjigjes mund të zgjatet deri në dy muaj të tjerë. Zgjatjen dhe arsyet i shpjegojmë brenda muajit të parë. Nëse nuk veprojmë, shpjegojmë arsyen dhe mundësitë e ankesës dhe mjetit gjyqësor brenda atij afati."
         ]
       },
       {
         "id": "rights",
-        "title": "Pyetje dhe kërkesa për të dhënat",
+        "title": "Të drejtat dhe zgjedhjet e tua",
         "paragraphs": [
-          "Mund të kontaktosh PREJ SH.P.K. për informacion, korrigjim ose kërkesë për fshirjen e llogarisë dhe të dhënave. Përdor faqen “Fshirja e llogarisë” në menynë më sipër ose kontaktin më poshtë.",
-          "Na jep vetëm të dhënat minimale për ta identifikuar llogarinë. Mos dërgo fjalëkalime, kode verifikimi, dokumente identiteti ose të dhëna karte me email. Verifikimi i pronësisë së llogarisë bëhet veçmas para ndonjë fshirjeje."
+          "Sipas kushteve të ligjit të zbatueshëm, mund të kërkosh qasje te të dhënat, korrigjim, fshirje, kufizim të përpunimit dhe një kopje të transferueshme të të dhënave që ke dhënë. Mund të kundërshtosh përpunimin mbi bazën e interesit legjitim dhe të tërheqësh pëlqimin kur ai është baza. Mund të ankohesh te Agjencia për Informim dhe Privatësi e Kosovës ose të kërkosh mjet gjyqësor.",
+          "Në cilindo aplikacion, hap profilin dhe zgjidh Kërko fshirjen e llogarisë. Kërkesa mbulon të njëjtën llogari të përbashkët në PREJ Taxi Rider dhe PREJ Taxi Driver. Për të dhëna të caktuara, ose kur nuk mund të hysh, përdor faqen Fshirja e llogarisë ose na dërgo email. Verifikojmë identitetin në mënyrë proporcionale; mos i dërgo kurrë personelit fjalëkalime ose kode verifikimi.",
+          "Ndryshimet thelbësore shpjegohen në këtë faqe dhe, kur duhet, përmes shërbimit. Data më poshtë identifikon këtë version."
+        ],
+        "links": [
+          {
+            "label": "Agjencia për Informim dhe Privatësi e Kosovës",
+            "url": "https://aip.rks-gov.net/"
+          },
+          {
+            "label": "Ligji 06/L-082 për mbrojtjen e të dhënave personale",
+            "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18616&lang=sq"
+          }
         ]
       }
     ]
@@ -64,65 +155,150 @@
   "delete-account": {
     "nav": "Fshirja e llogarisë",
     "title": "Kërko fshirjen e llogarisë",
-    "intro": "Dërgo një kërkesë për llogarinë dhe të dhënat e lidhura me PREJ Taxi ose PREJ Driver. Nuk ke nevojë të hysh në aplikacion.",
+    "intro": "Kërko fshirjen e llogarisë së përbashkët PREJ Taxi Rider dhe PREJ Taxi Driver dhe të dhënave të lidhura. Emaili është i disponueshëm pa hyrë ose instaluar aplikacionet.",
     "sections": [
       {
-        "id": "request-scope",
-        "title": "Çfarë të përfshish",
+        "id": "in-app",
+        "title": "Nga cilido aplikacion",
         "paragraphs": [
-          "Shëno aplikacionin, numrin e telefonit të lidhur me llogarinë dhe nëse kërkon fshirjen e plotë të llogarisë me të dhënat e lidhura apo vetëm të dhënave të caktuara. Nëse përdor të dy aplikacionet me të njëjtin numër, trego nëse kërkesa vlen për të dy."
+          "Hap profilin, zgjidh Kërko fshirjen e llogarisë, lexo fushëveprimin dhe konfirmo kërkesën. Konfirmimi i marrjes regjistron kërkesën; nuk do të thotë se fshirja ka përfunduar. Kërkesa mbulon të dy aplikacionet për të njëjtën llogari."
+        ]
+      },
+      {
+        "id": "request-scope",
+        "title": "Me email, edhe kur nuk mund të hysh",
+        "paragraphs": [
+          "Shkruaj në ferizixhevdet@gmail.com me numrin e telefonit të llogarisë dhe trego nëse kërkon fshirjen e llogarisë së përbashkët me të dhënat e lidhura apo ke një kërkesë për të dhëna të caktuara. Shëno PREJ Taxi Rider, PREJ Taxi Driver ose të dyja që të të ndihmojmë. Llogaria e përbashkët nuk fshihet veçmas vetëm për një aplikacion."
         ]
       },
       {
         "id": "next-steps",
-        "title": "Çfarë ndodh pas kërkesës",
+        "title": "Çfarë ndodh më pas",
         "paragraphs": [
-          "Afati i miratuar për fshirjen e të dhënave të zakonshme të llogarisë është 30 ditë pas verifikimit të pronësisë. Dokumentet financiare që ligji kërkon të ruhen përjashtohen nga kjo fshirje. Procedura e zbatimit dhe politika përfundimtare mbeten në përgatitje para publikimit.",
-          "PREJ SH.P.K. e shqyrton kërkesën dhe verifikon pronësinë e llogarisë para çdo veprimi. Do të sqarohen të dhënat që duhen fshirë dhe çdo dokument që duhet mbajtur për një arsye të dokumentuar. Një përgjigje ose çaktivizim i hyrjes nuk është konfirmim i përfundimit të fshirjes.",
-          "Profili, identifikuesit e pajisjes dhe të dhënat e lidhura shqyrtohen për fshirje. Faturat dhe regjistrat e detyrueshëm ruhen sipas afateve ligjore 6- ose 10-vjeçare që zbatohen për kategorinë, me qasje të kufizuar. Përjashtimi nga fshirja për detyrim ligjor parashikohet në Ligjin 06/L-082, neni 16(3.2). Shih draftin e privatësisë për fillimin dhe kushtet e afateve. Kjo faqe nuk kryen fshirje automatike."
+          "Regjistrojmë kërkesën dhe verifikojmë pronësinë e llogarisë para fshirjes. Profili i zakonshëm, pajisjet, sesionet, vendndodhja, njoftimet dhe të dhënat e lidhura të aplikimit vlerësohen për fshirje ose anonimizim. Udhëtimet aktive, pagesat e pazgjidhura, regjistrat e përbashkët të biznesit dhe ndalimet e veçanta ligjore mund të kërkojnë shqyrtim; shpjegojmë rezultatin dhe çfarë ruhet.",
+          "Objektivi ynë operacional është fshirja e të dhënave të zakonshme pa vonesë të panevojshme dhe brenda 30 ditëve pas verifikimit. Dokumentet financiare të detyrueshme mbeten për afatet 6- ose 10-vjeçare sipas kategorisë, të shpjeguara te Politika e privatësisë, me qasje të kufizuar. Kopjet rezervë dhe ato te ofruesit kërkojnë trajtim të veçantë. Hyrja e çaktivizuar ose konfirmimi i marrjes nuk provojnë vetvetiu përfundimin e fshirjes."
+        ]
+      },
+      {
+        "id": "request-deadline",
+        "title": "Kur merr përgjigje",
+        "paragraphs": [
+          "Përgjigjemi për veprimin e ndërmarrë brenda një muaji kalendarik nga marrja, pa vonesë të panevojshme. Verifikimi nuk e rinis afatin. Nëse kompleksiteti ose numri i kërkesave kërkon deri në dy muaj shtesë, të njoftojmë me arsyet brenda muajit të parë. Nëse nuk mund të veprojmë, shpjegojmë pse dhe mundësitë e ankesës e mjetit gjyqësor. Mund të ankohesh te Agjencia për Informim dhe Privatësi e Kosovës."
         ]
       },
       {
         "id": "sensitive-warning",
-        "title": "Mos dërgo të dhëna të ndjeshme",
+        "title": "Dërgo vetëm çfarë duhet",
         "paragraphs": [
-          "Mos përfshi fjalëkalime, kode SMS/OTP, fotografi të dokumenteve të identitetit ose numra karte. Përdor vetëm numrin e llogarisë dhe kërkesën. Mos dërgo të dhënat e një personi tjetër."
+          "Mos dërgo me email fjalëkalime, kode SMS/OTP, fotografi dokumentesh identiteti, numra kartash pagese ose të dhëna private të personave të tjerë. Verifikimi i llogarisë bëhet veçmas. Çinstalimi i aplikacionit nuk fshin llogarinë."
         ]
       }
     ],
     "button": "Përgatit kërkesën me email",
     "subject": "PREJ — kërkesë për fshirjen e llogarisë dhe të dhënave",
-    "body": "Për PREJ SH.P.K.\n\nAplikacioni: [PREJ Taxi / PREJ Driver / të dy]\nTelefoni i llogarisë: [shëno numrin tënd]\nKërkesa: [fshirja e llogarisë dhe të dhënave të lidhura / të dhëna të caktuara]\n\nJu lutem më tregoni hapat për verifikimin e llogarisë dhe përpunimin e kërkesës.",
-    "sendExplanation": "Butoni hap vetëm një draft në aplikacionin tënd të emailit. Kontrolloje dhe dërgoje vetë. Kjo faqe nuk dërgon email, nuk mbledh përmbajtjen dhe nuk konfirmon fshirjen.",
-    "manualTitle": "Nëse nuk hapet emaili",
-    "manualText": "Kopjo adresën dhe modelin më poshtë në shërbimin tënd të emailit. Plotëso vetëm fushat brenda kllapave."
+    "body": "Drejtuar PREJ SH.P.K.\n\nAplikacioni i përdorur: [PREJ Taxi Rider / PREJ Taxi Driver / të dyja]\nNumri i telefonit të llogarisë: [numri yt]\nKërkesa: [fshini llogarinë time të përbashkët PREJ dhe të dhënat e lidhura në të dy aplikacionet / përshkruaj një kërkesë për të dhëna të caktuara]\n\nJu lutem shpjegoni hapat e verifikimit të identitetit dhe trajtimit.",
+    "sendExplanation": "Ky buton hap një draft në aplikacionin tënd të emailit. Shqyrtoje dhe dërgoje vetë. Kjo faqe nuk e dërgon emailin dhe nuk konfirmon fshirjen.",
+    "manualTitle": "Nëse aplikacioni i emailit nuk hapet",
+    "manualText": "Kopjo adresën dhe modelin më poshtë në Gmail ose një shërbim tjetër emaili. Plotëso kllapat dhe dërgoje vetë mesazhin. Nuk duhet të hysh në PREJ."
   },
   "support": {
     "nav": "Ndihma",
     "title": "Ndihmë për aplikacionet PREJ",
-    "intro": "Informacion dhe kontakt për PREJ Taxi dhe PREJ Driver nga PREJ SH.P.K.",
+    "intro": "Ndihmë për PREJ Taxi Rider dhe PREJ Taxi Driver nga PREJ SH.P.K.",
     "sections": [
       {
         "id": "apps",
-        "title": "Dy aplikacione, role të qarta",
+        "title": "Zgjidh aplikacionin e duhur",
         "paragraphs": [
-          "PREJ Taxi është aplikacioni për kërkimin dhe ndjekjen e udhëtimit si pasagjer. PREJ Driver është aplikacioni për shoferët me qasje të aktivizuar, oferta dhe menaxhim udhëtimi.",
-          "Aplikacionet janë në përgatitje për publikim. Kjo faqe nuk njofton disponueshmëri të përgjithshme në Google Play, mbulim qytetesh apo orar të garantuar shërbimi."
+          "PREJ Taxi Rider u mundëson pasagjerëve të kërkojnë dhe ndjekin udhëtimet. PREJ Taxi Driver është për shoferët me qasje të aktivizuar te ofertat dhe menaxhimi i udhëtimeve. Disponueshmëria varet nga ofruesit pjesëmarrës të transportit dhe shërbimi i treguar në aplikacion."
         ]
       },
       {
         "id": "help",
-        "title": "Na trego çfarë ndodhi",
+        "title": "Kontakto ndihmën",
         "paragraphs": [
-          "Kontakto emailin më poshtë dhe përfshi aplikacionin, versionin, modelin e pajisjes dhe një përshkrim të shkurtër të problemit. Nëse dërgon një pamje ekrani, largo më parë emrat, numrat e telefonit, adresat e sakta dhe të dhënat e pagesës.",
-          "Mos dërgo fjalëkalime ose kode verifikimi. Për kërkesat e të dhënave përdor faqet e privatësisë dhe fshirjes së llogarisë."
+          "Dërgo email në ferizixhevdet@gmail.com me emrin dhe versionin e aplikacionit, modelin e pajisjes, kohën e përafërt dhe një përshkrim të shkurtër të problemit. Përfshi referencën e udhëtimit kur duhet. Largo emrat, numrat e telefonit, adresat e sakta dhe hollësitë e pagesave të personave të tjerë nga screenshot-et.",
+          "Mos dërgo kurrë fjalëkalime ose kode verifikimi. Për qasje, korrigjim ose fshirje të të dhënave përdor faqet Privatësia dhe Fshirja e llogarisë. Ky email nuk është shërbim emergjence; për ndihmë të menjëhershme kontakto shërbimin përkatës lokal të emergjencës."
         ]
       },
       {
         "id": "payments",
         "title": "Tarifa dhe pagesa",
         "paragraphs": [
-          "Kontrollo mënyrën e pagesës dhe tarifën në ekranin përkatës të udhëtimit. Materialet e testimit verifikojnë rrjedhën me para të gatshme. Pagesat me kartë ose portofoli elektronik nuk duhen konsideruar të disponueshme pa u shfaqur si të aktivizuara në shërbimin përkatës."
+          "Kontrollo tarifën dhe mënyrën e pagesës të treguar para konfirmimit të udhëtimit. Shërbimi aktual përdor pagesë me para në dorë te ofruesi i transportit; aplikacionet nuk ofrojnë pagesë me kartë ose portofol elektronik. Kontakto ndihmën me referencën e udhëtimit për sqarimin e tarifës ose statusit të pagesës."
+        ]
+      },
+      {
+        "id": "location-help",
+        "title": "Vendndodhja dhe njoftimet",
+        "paragraphs": [
+          "Në Rider mund të zgjedhësh manualisht adresën e nisjes. Driver kërkon vendndodhjen kur je online ose në udhëtim; kontrollo lejet dhe cilësimet e baterisë nëse përditësimet ndalen. Dil offline ose përfundo turnin kur ndalon punën. Kufizimet e rrjetit dhe pajisjes mund të ndikojnë te harta, mbërritja dhe njoftimet."
+        ]
+      },
+      {
+        "id": "demo",
+        "title": "Qasja demonstrative",
+        "paragraphs": [
+          "Ekranet dhe llogaritë e shënuara qartë Demo përdorin udhëtime dhe të dhëna sintetike. Demo nuk porosit transport, nuk kryen pagesa dhe nuk provon se ka shofer të disponueshëm. Për udhëtim real përdor shërbimin normal."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "nav": "Kushtet",
+    "title": "Kushtet e përdorimit",
+    "intro": "Kushtet për përdorimin e PREJ Taxi Rider dhe PREJ Taxi Driver, të ofruara nga PREJ SH.P.K., Mitrovicë, Kosovë.",
+    "sections": [
+      {
+        "id": "service",
+        "title": "Aplikacionet dhe transporti",
+        "paragraphs": [
+          "Këto kushte zbatohen nga publikimi për përdorimin e aplikacioneve PREJ. Rider ndihmon kërkimin dhe ndjekjen e udhëtimeve; Driver ndihmon shoferët e autorizuar të menaxhojnë ofertat dhe udhëtimet. PREJ ofron softuerin. Kontrollo ofruesin e transportit dhe informacionin e udhëtimit të treguar në shërbim; këto kushte nuk zëvendësojnë kushtet e zbatueshme të transportuesit dhe nuk krijojnë një kontratë të veçantë transporti të premtuar."
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Llogaria jote",
+        "paragraphs": [
+          "Përdor informacion të saktë dhe një numër telefoni që ke të drejtë ta përdorësh. Mbaji private qasjen dhe kodet e verifikimit. Mos u paraqit si person tjetër, mos ndaj qasjen në mënyrë të papërshtatshme, mos dorëzo dokumente të rreme dhe mos keqpërdor të dhënat e të tjerëve. Qasja Driver kërkon miratimin dhe autorizimin përkatës; vetë llogaria nuk është licencë transporti."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "Rezervimet, tarifat dhe pagesa me para në dorë",
+        "paragraphs": [
+          "Kontrollo nisjen, destinacionin, tarifën dhe mënyrën e pagesës para konfirmimit. Shërbimi aktual përdor pagesë me para në dorë te ofruesi i transportit. Nuk ofrohen pagesa me kartë ose portofol elektronik. Ndiq statusin në aplikacion; dërgimi i kërkesës nuk garanton pranimin nga një shofer.",
+          "Këto kushte nuk vendosin abonim, tarifë anulimi ose pagesë shtesë. Për një shumë të kundërshtuar ose status të pasaktë pagese, kontakto PREJ dhe ofruesin përkatës të transportit me referencën e udhëtimit. Dokumenti i shfaqur në aplikacion nuk provon vetvetiu se është kupon fiskal."
+        ]
+      },
+      {
+        "id": "safety",
+        "title": "Përdorim i sigurt dhe i ligjshëm",
+        "paragraphs": [
+          "Përdori aplikacionet ligjërisht dhe me respekt. Mos pengo shërbimin dhe mos tento qasje të paautorizuar. Shoferët duhet të ndjekin rregullat e trafikut, detyrimet e transportit dhe drejtimin e sigurt; përdore telefonin vetëm kur është e sigurt dhe e ligjshme. Itineraret dhe kohët e vlerësuara janë orientim dhe nuk zëvendësojnë shenjat ose kushtet e rrugës."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "Disponueshmëria dhe kufizimet e llogarisë",
+        "paragraphs": [
+          "Shërbimi varet nga ofruesit pjesëmarrës, lidhja dhe lejet e pajisjes. Informacioni i hartës, itinerarit dhe mbërritjes mund të ndryshojë. Kjo faqe nuk premton mbulim të caktuar qytetesh, orar shërbimi ose disponueshmëri pa ndërprerje.",
+          "Qasja mund të kufizohet kur duhet për sigurinë e llogarisë, keqpërdorim ose humbje të të drejtës së shoferit. Kontakto ndihmën për shpjegim ose shqyrtim. Çinstalimi nuk e mbyll llogarinë; përdor procesin e Fshirjes së llogarisë. Mbyllja e llogarisë nuk anulon detyrime që duhet të mbeten ligjërisht."
+        ]
+      },
+      {
+        "id": "demo",
+        "title": "Demo është e ndarë nga shërbimi real",
+        "paragraphs": [
+          "Një hapësirë e shënuar qartë Demo përdor llogari dhe udhëtime sintetike për demonstrim. Nuk krijon rezervime reale, nuk kryen pagesa dhe nuk paraqet disponueshmëri live të shoferëve. Mos vendos të dhëna reale pasagjerësh në material demonstrativ."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Privatësia, pyetjet dhe ndryshimet",
+        "paragraphs": [
+          "Politika e privatësisë shpjegon përpunimin e të dhënave dhe të drejtat e tua. Kontakto ferizixhevdet@gmail.com për pyetje ose ankesa për shërbimin. Këto kushte nuk përjashtojnë të drejta ose mjete juridike të detyrueshme nga ligji i zbatueshëm për konsumatorët, transportin ose të dhënat personale.",
+          "Ndryshimet thelbësore shpjegohen në këtë faqe dhe përmes shërbimit kur duhet. Data e përditësimit identifikon versionin. Asnjë ndryshim nuk heq të drejta që tashmë të takojnë."
         ]
       }
     ]
