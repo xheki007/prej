@@ -1,0 +1,309 @@
+{
+  "ui": {
+    "skip": "Skip to content",
+    "languages": "Language",
+    "pages": "App information",
+    "contact": "App and privacy contact",
+    "company": "Company website",
+    "updated": "Updated"
+  },
+  "privacy": {
+    "nav": "Privacy",
+    "title": "Privacy policy",
+    "intro": "How PREJ SH.P.K. uses personal data for PREJ Taxi Rider and PREJ Taxi Driver.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Who is responsible",
+        "paragraphs": [
+          "PREJ SH.P.K., Mitrovicë, Kosovo, is responsible for the personal data it processes to operate these apps. Contact us at ferizixhevdet@gmail.com. This policy applies from its publication to PREJ Taxi Rider (com.prejtaxi.rider) and PREJ Taxi Driver (com.prejtaxi.driver).",
+          "A taxi company or driver may also process information to provide transport and meet its own legal obligations. The transport provider shown for your trip is distinct from PREJ's operation of the app."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Information we use",
+        "paragraphs": [
+          "Account information includes your phone number, display name, account and device identifiers, sign-in verification records and active sessions. An email address is used when you provide one. Security records can include IP addresses, device information, request times and actions affecting the account.",
+          "Trip information includes pickup, destination and stops, coordinates and addresses, times, assigned driver and vehicle, trip status, fare, cash payment status and receipts. Reservations or bookings made for someone else may include the passenger name, contact details and necessary notes supplied by you or an authorized operator.",
+          "Driver information includes applications, verification documents you submit, vehicle information, fleet membership and work sessions. Notifications use device and installation identifiers, push tokens and delivery records. Support requests include the information and attachments you choose to send; include only what is needed and avoid other people's private details.",
+          "Map and notification services also process technical information such as IP addresses, device metadata, diagnostics, installation identifiers and map interactions. The providers and their roles are described below."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Why we use data and the legal basis",
+        "paragraphs": [
+          "We use account verification, booking and trip data, and the location needed for an online driver or trip, to provide the app services you request or take steps at your request before providing them. This is processing necessary for the service relationship, rather than a blanket consent to unrelated uses.",
+          "We use limited security and support records for our legitimate interests in protecting accounts, preventing fraud and abuse, investigating faults and resolving service issues, while considering your rights. Financial records required by tax and accounting law are processed to meet those legal obligations.",
+          "Where an optional feature relies on consent, you can withdraw it without affecting earlier lawful processing. Device permissions control access to location and notifications; refusing or withdrawing them can prevent features that need them. You can choose a pickup address manually in Rider. Driver availability and trip tracking require location.",
+          "We do not use trip location for advertising. Dispatch and fare calculations use service rules; contact us if you want an explanation or human review of an outcome affecting you.",
+          "To respect completed deletion requests when backups are restored, we may retain limited deletion records and recovery copies. These records can include pseudonymous account identifiers and processing status, which may remain personal data. Their purpose is to meet data-protection obligations and prevent deleted account data from being reintroduced during recovery."
+        ]
+      },
+      {
+        "id": "location",
+        "title": "Location in Rider and Driver",
+        "paragraphs": [
+          "PREJ Taxi Rider uses location with your permission while you use the app to help set a pickup point and display the map. Rider does not require background location tracking. You can enter an address instead.",
+          "PREJ Taxi Driver sends location while you are online or on a trip for nearby offers, taxi assignment, arrival updates and trip tracking. With the required background permission, this can continue when the app is in the background, closed or the screen is off. PREJ and the authorized taxi operator use this information; the passenger receives the location needed to follow the assigned trip.",
+          "Go offline or end your shift to stop location sharing for that shift. Simply leaving the screen is not the same as going offline. Device settings, connectivity and battery restrictions can affect updates. Manage location and notification permissions in your device settings.",
+          "Uninstalling an app does not delete your shared PREJ account or information already held by the service. Use the account deletion options below."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "Who receives information",
+        "paragraphs": [
+          "Passengers, assigned drivers and authorized fleet or operator staff receive information needed for their role in booking, dispatch, transport, support and administration. Access is limited by role. We may disclose necessary records when required by law or to handle a specific legal claim.",
+          "Google Maps displays maps. Google Places, Geocoding and Routes process address searches, place identifiers and coordinates for finding places, route previews and arrival estimates. Google may also process device metadata, IP addresses, diagnostics, identifiers and map interactions. The OSRM route engine used for fare estimates runs within PREJ's infrastructure and uses OpenStreetMap data.",
+          "Twilio Verify processes your phone number and SMS verification requests and checks. Expo Push and Google Firebase Cloud Messaging deliver Android notifications using push or installation identifiers, message content and relevant account, event or trip references. Disabling a token in PREJ is not itself confirmation that a provider has erased its records.",
+          "PREJ operates the application database and backups on its own host. API traffic passes through ngrok, which can process connection information and the request data needed to relay it. GitHub Pages serves these public information pages and receives normal web connection data. If you email us, Google Gmail processes your email and attachments to deliver and store the correspondence.",
+          "For recovery of deletion records, we use a private GitHub repository to store encrypted recovery copies. We encrypt the selected content before upload and keep the recovery encryption key separately, outside GitHub. This is separate from the public GitHub Pages website and is not a copy of the full application database."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Providers outside Kosovo",
+        "paragraphs": [
+          "International providers may process information outside Kosovo. Their retention practices and locations are not all the same as PREJ's. Cross-border processing must meet the applicable legal requirements; you may ask PREJ for information about the recipients, locations and safeguards applicable to your data.",
+          "Provider privacy information is linked below. These notices do not replace PREJ's responsibility to respond to your data request, and this policy does not promise that deleting a PREJ account immediately removes every provider copy."
+        ],
+        "links": [
+          {
+            "label": "Google privacy",
+            "url": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "Twilio privacy",
+            "url": "https://www.twilio.com/en-us/legal/privacy"
+          },
+          {
+            "label": "Expo privacy",
+            "url": "https://expo.dev/privacy"
+          },
+          {
+            "label": "Firebase privacy and security",
+            "url": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "label": "ngrok — data processing terms",
+            "url": "https://ngrok.com/dpa"
+          },
+          {
+            "label": "GitHub privacy",
+            "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          },
+          {
+            "label": "Twilio — data protection addendum",
+            "url": "https://www.twilio.com/en-us/legal/data-protection-addendum"
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "How long information is kept",
+        "paragraphs": [
+          "We keep ordinary account, trip and driver information while it is needed to provide the service, verify eligibility or resolve a specific support or security issue. When it is no longer needed, it is subject to deletion or anonymization. Security records and driver documents are assessed for their purpose and any specific legal obligation; they are not all financial records.",
+          "For a verified account deletion request, our operational target is to delete ordinary account data without undue delay and within 30 days after verification. Required financial records and a specific documented legal hold may be excluded. We explain what remains, why and for how long. This target does not postpone the legal response deadline below.",
+          "Kosovo tax records are retained for at least 6 years after the relevant tax period. For VAT invoices and receipts, the 6-year period begins on 1 January after the year of the taxable event. Journals, general ledgers and supporting accounting books have a minimum 10-year period from the last day of the financial year. Records relating to electronic services have a 10-year period only where that classification applies. Receiving a taxi receipt electronically does not by itself make transport an electronic service.",
+          "Retention follows the actual document category and obligation, with access limited to the lawful purpose. An invoice is not a reason to keep the whole profile or raw GPS history for 6 or 10 years. Specific legal claims may require particular records to be preserved while the claim is handled.",
+          "Backups and provider systems may still contain copies after removal from active systems. They require separate handling; account deletion is not a promise of immediate removal from every archive. You can request the retention criteria and the outcome for your data.",
+          "Retention of deletion records and their recovery copies is assessed against the need to honour deletion when relevant backups are restored, demonstrate the handling of requests and meet specific legal obligations. Removing a file or branch does not by itself remove earlier Git history or other copies; these require separate review and handling. Encryption protects the content but does not make personal data anonymous or establish that it has been erased."
+        ],
+        "links": [
+          {
+            "label": "Law 08/L-257 — administration of tax procedures",
+            "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=85269"
+          },
+          {
+            "label": "Law 05/L-037 — value added tax",
+            "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=11015"
+          },
+          {
+            "label": "Law 06/L-032 — accounting and financial reporting",
+            "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=16268"
+          }
+        ]
+      },
+      {
+        "id": "request-deadline",
+        "title": "Response deadline",
+        "paragraphs": [
+          "We provide information about action on your request without undue delay and within one calendar month of receiving it. Identity verification does not restart this deadline. The separate operational deletion target is 30 days after verification.",
+          "Where the complexity or number of requests justifies an extension, the response period can be extended by up to two further months. We explain the extension and reasons within the first month. If we do not act, we explain why and your complaint and judicial remedy options within that deadline."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Your rights and choices",
+        "paragraphs": [
+          "Subject to the conditions in applicable law, you can request access to your data, correction, erasure, restriction of processing and a portable copy of data you supplied. You can object to processing based on legitimate interests and withdraw consent where consent is the basis. You may complain to Kosovo's Information and Privacy Agency or seek a judicial remedy.",
+          "In either app, open your profile and choose Request account deletion. The request covers the same shared account in PREJ Taxi Rider and PREJ Taxi Driver. For a request about specific data, or if you cannot sign in, use the Account deletion page or email us. We verify identity proportionately; never send passwords or verification codes to staff.",
+          "We explain material changes on this page and, where necessary, through the service. The date below identifies this version."
+        ],
+        "links": [
+          {
+            "label": "Kosovo Information and Privacy Agency",
+            "url": "https://aip.rks-gov.net/"
+          },
+          {
+            "label": "Law 06/L-082 on personal data protection",
+            "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18616&lang=sq"
+          }
+        ]
+      }
+    ]
+  },
+  "delete-account": {
+    "nav": "Account deletion",
+    "title": "Request account deletion",
+    "intro": "Request deletion of your shared PREJ Taxi Rider and PREJ Taxi Driver account and associated data. Email is available without signing in or installing either app.",
+    "sections": [
+      {
+        "id": "in-app",
+        "title": "From either app",
+        "paragraphs": [
+          "Open your profile, choose Request account deletion, read the scope and confirm your request. The acknowledgement records the request; it does not mean deletion is already complete. The request covers both apps for the same account."
+        ]
+      },
+      {
+        "id": "request-scope",
+        "title": "By email, including when you cannot sign in",
+        "paragraphs": [
+          "Write to ferizixhevdet@gmail.com with your account phone number and say whether you want the shared account and associated data deleted or are making a request about specific data. Identify PREJ Taxi Rider, PREJ Taxi Driver or both so we can assist you. A shared account is not deleted separately for just one app."
+        ]
+      },
+      {
+        "id": "next-steps",
+        "title": "What happens next",
+        "paragraphs": [
+          "We record the request and verify account ownership before erasure. Ordinary profile, device, session, location, notification and associated application data are assessed for deletion or anonymization. Active trips, unresolved payments, shared business records and specific legal holds may require review; we explain the outcome and any retained records.",
+          "Our operational target is ordinary-data deletion without undue delay and within 30 days after verification. Required financial documents remain for the category-specific 6- or 10-year periods explained in the Privacy policy, with restricted access. Backups and provider copies require separate handling. A disabled sign-in or an acknowledgement alone is not confirmation of completed deletion."
+        ]
+      },
+      {
+        "id": "request-deadline",
+        "title": "When you receive a response",
+        "paragraphs": [
+          "We respond about action taken within one calendar month of receipt, without undue delay. Verification does not restart that clock. If complexity or the number of requests requires up to two additional months, we notify you with reasons within the first month. If we cannot act, we explain why and the complaint and judicial remedy options. You can complain to Kosovo's Information and Privacy Agency."
+        ]
+      },
+      {
+        "id": "sensitive-warning",
+        "title": "Send only what is necessary",
+        "paragraphs": [
+          "Do not email passwords, SMS/OTP codes, identity-document photographs, payment-card numbers or another person's private data. Account verification takes place separately. Uninstalling an app does not delete its account."
+        ]
+      }
+    ],
+    "button": "Prepare an email request",
+    "subject": "PREJ — account and data deletion request",
+    "body": "To PREJ SH.P.K.\n\nApp used: [PREJ Taxi Rider / PREJ Taxi Driver / both]\nAccount phone number: [your number]\nRequest: [delete my shared PREJ account and associated data in both apps / describe a specific data request]\n\nPlease explain the identity verification and processing steps.",
+    "sendExplanation": "This button opens a draft in your email app. Review and send it yourself. This page does not send the email or confirm deletion.",
+    "manualTitle": "If your email app does not open",
+    "manualText": "Copy the address and template below into Gmail or another email service. Fill in the brackets and send the message yourself. No sign-in to PREJ is needed."
+  },
+  "support": {
+    "nav": "Help",
+    "title": "Help with PREJ apps",
+    "intro": "Support for PREJ Taxi Rider and PREJ Taxi Driver from PREJ SH.P.K.",
+    "sections": [
+      {
+        "id": "apps",
+        "title": "Choose the right app",
+        "paragraphs": [
+          "PREJ Taxi Rider lets passengers request and follow trips. PREJ Taxi Driver is for drivers with activated access to offers and trip management. Availability depends on the participating transport providers and the service shown in the app."
+        ]
+      },
+      {
+        "id": "help",
+        "title": "Contact support",
+        "paragraphs": [
+          "Email ferizixhevdet@gmail.com with the app name and version, device model, approximate time and a brief description of the issue. Include a trip reference if relevant. Remove other people's names, phone numbers, exact addresses and payment details from screenshots.",
+          "Never send passwords or verification codes. For access, correction or deletion of data, use the Privacy and Account deletion pages. This support email is not an emergency service; contact the appropriate local emergency service when immediate help is needed."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "Fare and payment",
+        "paragraphs": [
+          "Check the displayed fare and payment method before confirming a trip. The current service uses cash payment to the transport provider; these apps do not offer card payment or a wallet. Contact support with the trip reference if the fare or payment status needs clarification."
+        ]
+      },
+      {
+        "id": "location-help",
+        "title": "Location and notifications",
+        "paragraphs": [
+          "Rider can use a manually chosen pickup address. Driver needs location while online or on a trip; check permissions and battery settings if updates stop. Go offline or end your shift when you stop working. Network and device restrictions can affect map, arrival and notification updates."
+        ]
+      },
+      {
+        "id": "demo",
+        "title": "Demonstration access",
+        "paragraphs": [
+          "Screens and accounts explicitly marked Demo use synthetic trips and data. A demo does not order transport, charge money or prove that a driver is available. Use the normal service for a real trip."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "nav": "Terms",
+    "title": "Terms of use",
+    "intro": "Conditions for using PREJ Taxi Rider and PREJ Taxi Driver, provided by PREJ SH.P.K., Mitrovicë, Kosovo.",
+    "sections": [
+      {
+        "id": "service",
+        "title": "The apps and transport service",
+        "paragraphs": [
+          "These terms apply from publication to your use of the PREJ apps. Rider helps request and follow trips; Driver helps authorized drivers manage offers and trips. PREJ provides the software. Check the transport provider and trip information shown in the service; these terms do not replace that provider's applicable transport terms or create a separate promised transport contract."
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Your account",
+        "paragraphs": [
+          "Use accurate information and a phone number you are entitled to use. Keep access and verification codes private. Do not impersonate others, share access improperly, submit false documents or misuse another person's data. Driver access requires the applicable approval and authorization; an account alone is not a transport licence."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "Bookings, fares and cash payment",
+        "paragraphs": [
+          "Review pickup, destination, displayed fare and payment method before confirming. The service currently uses cash payment to the transport provider. Card payments and a wallet are not offered. Follow the status shown in the app; submitting a request does not guarantee that a driver will accept it.",
+          "These terms do not introduce a subscription, cancellation fee or extra charge. For a disputed amount or incorrect payment status, contact PREJ and the relevant transport provider with the trip reference. A document shown in the app does not by itself establish that it is a fiscal receipt."
+        ]
+      },
+      {
+        "id": "safety",
+        "title": "Safe and lawful use",
+        "paragraphs": [
+          "Use the apps lawfully and respectfully. Do not interfere with the service or attempt unauthorized access. Drivers must follow traffic rules, their transport obligations and safe driving practices; interact with the phone only when safe and lawful. Route and arrival estimates are guidance and do not override road signs or conditions."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "Availability and account restrictions",
+        "paragraphs": [
+          "Service depends on participating providers, connectivity and device permissions. Map, route and arrival information can change. No particular city coverage, service hours or uninterrupted availability is promised by this page.",
+          "Access may be restricted where needed for account security, misuse or loss of driver eligibility. Contact support to ask for an explanation or review. Uninstalling the app does not close the account; use the Account deletion process. Closing an account does not cancel obligations that must lawfully remain."
+        ]
+      },
+      {
+        "id": "demo",
+        "title": "Demo is separate from real service",
+        "paragraphs": [
+          "An area explicitly marked Demo uses synthetic accounts and journeys for demonstration. It does not place real bookings, perform payments or represent live driver availability. Do not enter real passenger data into demonstration material."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Privacy, questions and changes",
+        "paragraphs": [
+          "The Privacy policy explains personal-data processing and your rights. Contact ferizixhevdet@gmail.com for service questions or complaints. These terms do not exclude rights or remedies that applicable consumer, transport or data-protection law makes mandatory.",
+          "Material changes will be explained on this page and through the service where needed. The update date identifies this version. No change removes rights that already apply to you."
+        ]
+      }
+    ]
+  }
+}

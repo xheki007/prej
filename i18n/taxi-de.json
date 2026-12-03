@@ -1,0 +1,309 @@
+{
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "languages": "Sprache",
+    "pages": "App-Informationen",
+    "contact": "Kontakt für Apps und Datenschutz",
+    "company": "Unternehmenswebsite",
+    "updated": "Aktualisiert"
+  },
+  "privacy": {
+    "nav": "Datenschutz",
+    "title": "Datenschutzerklärung",
+    "intro": "Wie PREJ SH.P.K. personenbezogene Daten für PREJ Taxi Rider und PREJ Taxi Driver verwendet.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Wer verantwortlich ist",
+        "paragraphs": [
+          "PREJ SH.P.K., Mitrovicë, Kosovo, ist für die personenbezogenen Daten verantwortlich, die das Unternehmen zum Betrieb dieser Apps verarbeitet. Kontakt: ferizixhevdet@gmail.com. Diese Erklärung gilt ab ihrer Veröffentlichung für PREJ Taxi Rider (com.prejtaxi.rider) und PREJ Taxi Driver (com.prejtaxi.driver).",
+          "Ein Taxiunternehmen oder Fahrer kann Informationen außerdem zur Beförderung und zur Erfüllung eigener gesetzlicher Pflichten verarbeiten. Der für deine Fahrt angegebene Beförderungsanbieter ist vom App-Betrieb durch PREJ zu unterscheiden."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Welche Informationen wir verwenden",
+        "paragraphs": [
+          "Kontodaten umfassen Telefonnummer, Anzeigename, Konto- und Gerätekennungen, Nachweise zur Anmeldung und aktive Sitzungen. Eine E-Mail-Adresse wird verwendet, wenn du sie angibst. Sicherheitsaufzeichnungen können IP-Adressen, Geräteinformationen, Anfragezeiten und kontobezogene Aktionen enthalten.",
+          "Fahrtdaten umfassen Abholort, Ziel und Zwischenstopps, Koordinaten und Adressen, Zeiten, zugewiesenen Fahrer und Fahrzeug, Fahrtstatus, Fahrpreis, Barzahlungsstatus und Belege. Reservierungen oder Buchungen für andere können deren Namen, Kontaktdaten und notwendige Hinweise enthalten, die du oder ein berechtigter Mitarbeiter bereitstellt.",
+          "Fahrerdaten umfassen Bewerbungen, eingereichte Prüfunterlagen, Fahrzeuginformationen, Flottenzugehörigkeit und Arbeitssitzungen. Benachrichtigungen verwenden Geräte- und Installationskennungen, Push-Token und Zustellaufzeichnungen. Supportanfragen enthalten deine freiwillig mitgeteilten Informationen und Anhänge. Gib nur notwendige Angaben an und vermeide private Details anderer Personen.",
+          "Karten- und Benachrichtigungsdienste verarbeiten auch technische Informationen wie IP-Adressen, Gerätemetadaten, Diagnosedaten, Installationskennungen und Karteninteraktionen. Die Anbieter und ihre Aufgaben werden unten erläutert."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Zwecke und Rechtsgrundlagen",
+        "paragraphs": [
+          "Wir verwenden Kontoverifizierung, Buchungs- und Fahrtdaten sowie den für einen verfügbaren Fahrer oder eine Fahrt benötigten Standort, um die von dir angefragten App-Dienste bereitzustellen oder auf deine Anfrage vorbereitende Schritte auszuführen. Diese Verarbeitung ist für das Dienstverhältnis erforderlich und keine pauschale Einwilligung in andere Nutzungen.",
+          "Begrenzte Sicherheits- und Supportaufzeichnungen verwenden wir aufgrund unserer berechtigten Interessen am Schutz von Konten, der Betrugs- und Missbrauchsvermeidung, Fehleruntersuchung und Problemlösung, unter Berücksichtigung deiner Rechte. Steuer- und handelsrechtlich vorgeschriebene Finanzunterlagen verarbeiten wir zur Erfüllung gesetzlicher Pflichten.",
+          "Beruht eine optionale Funktion auf Einwilligung, kannst du diese widerrufen, ohne die Rechtmäßigkeit früherer Verarbeitung zu berühren. Geräteberechtigungen steuern den Zugriff auf Standort und Benachrichtigungen; Ablehnung oder Widerruf kann benötigte Funktionen verhindern. In Rider lässt sich die Abholadresse manuell auswählen. Fahrer-Verfügbarkeit und Fahrtverfolgung benötigen den Standort.",
+          "Wir verwenden den Fahrtstandort nicht für Werbung. Vermittlung und Fahrpreisberechnung folgen Dienstregeln. Kontaktiere uns für eine Erklärung oder die Überprüfung eines dich betreffenden Ergebnisses durch einen Menschen.",
+          "Damit abgeschlossene Löschanfragen auch bei der Wiederherstellung von Sicherungen beachtet werden, können wir begrenzte Löschprotokolle und Wiederherstellungskopien aufbewahren. Diese Protokolle können pseudonyme Kontokennungen und den Bearbeitungsstatus enthalten, die weiterhin personenbezogene Daten sein können. Sie dienen der Erfüllung von Datenschutzpflichten und sollen verhindern, dass gelöschte Kontodaten bei der Wiederherstellung erneut eingespielt werden."
+        ]
+      },
+      {
+        "id": "location",
+        "title": "Standort in Rider und Driver",
+        "paragraphs": [
+          "PREJ Taxi Rider verwendet den Standort mit deiner Erlaubnis während der App-Nutzung, um den Abholort auszuwählen und die Karte anzuzeigen. Rider benötigt keine Standortverfolgung im Hintergrund. Du kannst stattdessen eine Adresse eingeben.",
+          "PREJ Taxi Driver übermittelt den Standort, solange du online oder auf einer Fahrt bist, für Angebote in deiner Nähe, Taxizuweisung, Ankunftsinformationen und Fahrtverfolgung. Mit der erforderlichen Hintergrundberechtigung kann dies bei geschlossener App, im Hintergrund oder ausgeschaltetem Bildschirm fortgesetzt werden. PREJ und der berechtigte Taxi-Betreiber nutzen die Informationen; der Fahrgast erhält die für die zugewiesene Fahrt erforderlichen Standortdaten.",
+          "Gehe offline oder beende deine Schicht, um die Standortweitergabe für diese Schicht zu beenden. Nur den Bildschirm zu verlassen ist nicht dasselbe wie offline zu gehen. Geräteeinstellungen, Verbindung und Akku-Beschränkungen können Aktualisierungen beeinflussen. Standort- und Benachrichtigungsberechtigungen verwaltest du in den Geräteeinstellungen.",
+          "Die Deinstallation einer App löscht weder dein gemeinsames PREJ-Konto noch bereits beim Dienst gespeicherte Informationen. Nutze die unten beschriebenen Möglichkeiten zur Kontolöschung."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "Wer Informationen erhält",
+        "paragraphs": [
+          "Fahrgäste, zugewiesene Fahrer und berechtigte Mitarbeiter der Flotte oder des Betreibers erhalten die für ihre Aufgabe bei Buchung, Vermittlung, Beförderung, Support und Verwaltung notwendigen Informationen. Der Zugriff ist rollenbezogen beschränkt. Gesetzlich erforderliche Unterlagen oder Informationen für einen konkreten Rechtsanspruch können weitergegeben werden.",
+          "Google Maps zeigt Karten an. Google Places, Geocoding und Routes verarbeiten Adresssuchen, Ortskennungen und Koordinaten für die Ortssuche, Routenvorschau und Ankunftsschätzung. Google kann außerdem Gerätemetadaten, IP-Adressen, Diagnosedaten, Kennungen und Karteninteraktionen verarbeiten. Die OSRM-Routenberechnung für Fahrpreisschätzungen läuft in der PREJ-Infrastruktur und verwendet OpenStreetMap-Daten.",
+          "Twilio Verify verarbeitet deine Telefonnummer sowie Anfragen und Prüfungen zur SMS-Verifizierung. Expo Push und Google Firebase Cloud Messaging übermitteln Android-Benachrichtigungen anhand von Push- oder Installationskennungen, Nachrichteninhalt und relevanten Konto-, Ereignis- oder Fahrtreferenzen. Ein in PREJ deaktiviertes Token bestätigt noch keine Löschung der Daten beim Anbieter.",
+          "PREJ betreibt Anwendungsdatenbank und Sicherungskopien auf dem eigenen Host. API-Verkehr wird über ngrok weitergeleitet; dabei können Verbindungsinformationen und die zur Weiterleitung erforderlichen Anfragedaten verarbeitet werden. GitHub Pages stellt diese öffentlichen Informationsseiten bereit und erhält übliche Web-Verbindungsdaten. Bei E-Mails an uns verarbeitet Google Gmail Nachricht und Anhänge zur Zustellung und Speicherung der Korrespondenz.",
+          "Zur Wiederherstellung von Löschprotokollen nutzen wir ein privates GitHub-Repository für verschlüsselte Wiederherstellungskopien. Wir verschlüsseln die ausgewählten Inhalte vor dem Hochladen und bewahren den Wiederherstellungsschlüssel getrennt und außerhalb von GitHub auf. Dies ist von der öffentlichen GitHub-Pages-Website getrennt und keine Kopie der gesamten Anwendungsdatenbank."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Anbieter außerhalb des Kosovo",
+        "paragraphs": [
+          "Internationale Anbieter können Informationen außerhalb des Kosovo verarbeiten. Ihre Speicherpraktiken und Standorte stimmen nicht durchgehend mit denen von PREJ überein. Grenzüberschreitende Verarbeitung muss die geltenden gesetzlichen Anforderungen erfüllen. Du kannst PREJ nach den Empfängern, Standorten und für deine Daten geltenden Schutzmaßnahmen fragen.",
+          "Die Datenschutzhinweise der Anbieter sind unten verlinkt. Sie ersetzen nicht die Verantwortung von PREJ für deine Datenschutzanfrage. Diese Erklärung verspricht nicht, dass die Löschung eines PREJ-Kontos sofort jede Kopie bei Anbietern entfernt."
+        ],
+        "links": [
+          {
+            "label": "Google-Datenschutz",
+            "url": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "Twilio-Datenschutz",
+            "url": "https://www.twilio.com/en-us/legal/privacy"
+          },
+          {
+            "label": "Expo-Datenschutz",
+            "url": "https://expo.dev/privacy"
+          },
+          {
+            "label": "Firebase: Datenschutz und Sicherheit",
+            "url": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "label": "ngrok — Bedingungen zur Datenverarbeitung",
+            "url": "https://ngrok.com/dpa"
+          },
+          {
+            "label": "GitHub-Datenschutz",
+            "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          },
+          {
+            "label": "Twilio — Datenschutzvereinbarung",
+            "url": "https://www.twilio.com/en-us/legal/data-protection-addendum"
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "Wie lange Informationen gespeichert werden",
+        "paragraphs": [
+          "Gewöhnliche Konto-, Fahrt- und Fahrerdaten werden aufbewahrt, solange sie zur Dienstleistung, zur Prüfung der Nutzungsberechtigung oder zur Klärung eines konkreten Support- oder Sicherheitsfalls benötigt werden. Danach kommen sie für Löschung oder Anonymisierung in Betracht. Sicherheitsaufzeichnungen und Fahrerunterlagen werden anhand ihres Zwecks und konkreter gesetzlicher Pflichten bewertet; sie sind nicht sämtlich Finanzunterlagen.",
+          "Bei einer verifizierten Kontolöschungsanfrage ist unser operatives Ziel, gewöhnliche Kontodaten ohne unnötige Verzögerung und innerhalb von 30 Tagen nach der Verifizierung zu löschen. Gesetzlich erforderliche Finanzunterlagen und eine konkret dokumentierte rechtliche Aufbewahrung können ausgenommen sein. Wir erläutern, was verbleibt, weshalb und wie lange. Dieses Ziel verschiebt die unten genannte gesetzliche Antwortfrist nicht.",
+          "Steuerunterlagen im Kosovo werden mindestens 6 Jahre nach dem betreffenden Steuerzeitraum aufbewahrt. Bei Mehrwertsteuerrechnungen und Belegen beginnt die 6-Jahres-Frist am 1. Januar nach dem Jahr des steuerlichen Ereignisses. Journale, Hauptbücher und unterstützende Geschäftsbücher haben eine Mindestfrist von 10 Jahren ab dem letzten Tag des Geschäftsjahres. Für Aufzeichnungen zu elektronischen Dienstleistungen gelten 10 Jahre nur, wenn diese Einordnung tatsächlich zutrifft. Ein elektronisch empfangener Taxibeleg macht die Beförderung allein noch nicht zu einer elektronischen Dienstleistung.",
+          "Die Aufbewahrung richtet sich nach der tatsächlichen Dokumentenkategorie und Pflicht; der Zugriff ist auf den rechtmäßigen Zweck beschränkt. Eine Rechnung rechtfertigt nicht die Aufbewahrung des gesamten Profils oder roher GPS-Verläufe für 6 oder 10 Jahre. Konkrete Rechtsansprüche können die Aufbewahrung bestimmter Unterlagen während ihrer Bearbeitung erfordern.",
+          "Sicherungskopien und Anbietersysteme können nach der Entfernung aus aktiven Systemen noch Kopien enthalten. Diese benötigen eine gesonderte Bearbeitung; Kontolöschung verspricht keine sofortige Entfernung aus jedem Archiv. Du kannst die Aufbewahrungskriterien und das Ergebnis für deine Daten erfragen.",
+          "Die Aufbewahrung von Löschprotokollen und ihren Wiederherstellungskopien wird danach beurteilt, ob sie benötigt werden, um Löschungen bei der Wiederherstellung relevanter Sicherungen zu beachten, die Bearbeitung von Anfragen nachzuweisen und konkrete gesetzliche Pflichten zu erfüllen. Das Entfernen einer Datei oder eines Branches entfernt nicht automatisch den früheren Git-Verlauf oder andere Kopien; diese erfordern eine gesonderte Prüfung und Bearbeitung. Verschlüsselung schützt die Inhalte, macht personenbezogene Daten aber weder anonym noch bestätigt sie deren Löschung."
+        ],
+        "links": [
+          {
+            "label": "Gesetz 08/L-257 — Verwaltung von Steuerverfahren",
+            "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=85269"
+          },
+          {
+            "label": "Gesetz 05/L-037 — Mehrwertsteuer",
+            "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=11015"
+          },
+          {
+            "label": "Gesetz 06/L-032 — Rechnungslegung und Finanzberichterstattung",
+            "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=16268"
+          }
+        ]
+      },
+      {
+        "id": "request-deadline",
+        "title": "Antwortfrist",
+        "paragraphs": [
+          "Wir informieren ohne unnötige Verzögerung und innerhalb eines Kalendermonats nach Eingang über Maßnahmen zu deiner Anfrage. Die Identitätsprüfung startet diese Frist nicht neu. Das gesonderte operative Löschungsziel beträgt 30 Tage nach Verifizierung.",
+          "Rechtfertigen Umfang oder Anzahl der Anfragen eine Verlängerung, kann die Antwortfrist um bis zu zwei weitere Monate verlängert werden. Wir erläutern die Verlängerung und Gründe innerhalb des ersten Monats. Werden wir nicht tätig, erklären wir innerhalb dieser Frist die Gründe sowie Beschwerde- und gerichtliche Rechtsschutzmöglichkeiten."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Deine Rechte und Wahlmöglichkeiten",
+        "paragraphs": [
+          "Unter den Voraussetzungen des geltenden Rechts kannst du Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und eine übertragbare Kopie bereitgestellter Daten verlangen. Du kannst einer Verarbeitung aufgrund berechtigter Interessen widersprechen und eine Einwilligung widerrufen, wenn diese die Rechtsgrundlage ist. Du kannst dich bei der Informations- und Datenschutzbehörde des Kosovo beschweren oder gerichtlichen Rechtsschutz suchen.",
+          "Öffne in einer der Apps dein Profil und wähle Kontolöschung beantragen. Die Anfrage umfasst dasselbe gemeinsame Konto in PREJ Taxi Rider und PREJ Taxi Driver. Für bestimmte Daten oder wenn du dich nicht anmelden kannst, nutze die Seite Kontolöschung oder schreibe uns eine E-Mail. Die Identitätsprüfung erfolgt verhältnismäßig. Sende Mitarbeitern niemals Passwörter oder Bestätigungscodes.",
+          "Wesentliche Änderungen erläutern wir auf dieser Seite und erforderlichenfalls über den Dienst. Das Datum unten kennzeichnet diese Version."
+        ],
+        "links": [
+          {
+            "label": "Informations- und Datenschutzbehörde des Kosovo",
+            "url": "https://aip.rks-gov.net/"
+          },
+          {
+            "label": "Gesetz 06/L-082 zum Schutz personenbezogener Daten",
+            "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18616&lang=sq"
+          }
+        ]
+      }
+    ]
+  },
+  "delete-account": {
+    "nav": "Kontolöschung",
+    "title": "Kontolöschung beantragen",
+    "intro": "Beantrage die Löschung deines gemeinsamen PREJ Taxi Rider- und PREJ Taxi Driver-Kontos samt zugehöriger Daten. E-Mail ist ohne Anmeldung oder Installation einer App möglich.",
+    "sections": [
+      {
+        "id": "in-app",
+        "title": "In einer der beiden Apps",
+        "paragraphs": [
+          "Öffne dein Profil, wähle Kontolöschung beantragen, lies den Umfang und bestätige deine Anfrage. Die Eingangsbestätigung erfasst die Anfrage; sie bedeutet noch keine abgeschlossene Löschung. Die Anfrage umfasst beide Apps für dasselbe Konto."
+        ]
+      },
+      {
+        "id": "request-scope",
+        "title": "Per E-Mail, auch ohne Anmeldung",
+        "paragraphs": [
+          "Schreibe an ferizixhevdet@gmail.com mit der Telefonnummer deines Kontos. Gib an, ob du das gemeinsame Konto samt zugehöriger Daten löschen lassen möchtest oder eine Anfrage zu bestimmten Daten stellst. Nenne PREJ Taxi Rider, PREJ Taxi Driver oder beide, damit wir dir helfen können. Ein gemeinsames Konto wird nicht getrennt für nur eine App gelöscht."
+        ]
+      },
+      {
+        "id": "next-steps",
+        "title": "Was danach geschieht",
+        "paragraphs": [
+          "Wir erfassen die Anfrage und prüfen vor der Löschung die Kontoinhaberschaft. Gewöhnliche Profil-, Geräte-, Sitzungs-, Standort-, Benachrichtigungs- und zugehörige Bewerbungsdaten werden auf Löschung oder Anonymisierung geprüft. Aktive Fahrten, offene Zahlungen, gemeinsame Geschäftsunterlagen und konkrete rechtliche Aufbewahrungspflichten können eine Prüfung erfordern. Wir erläutern das Ergebnis und verbleibende Unterlagen.",
+          "Unser operatives Ziel ist die Löschung gewöhnlicher Daten ohne unnötige Verzögerung innerhalb von 30 Tagen nach Verifizierung. Vorgeschriebene Finanzunterlagen bleiben für die in der Datenschutzerklärung erläuterten kategoriebezogenen Fristen von 6 oder 10 Jahren zugriffsbeschränkt erhalten. Sicherungskopien und Anbieterkopien benötigen eine gesonderte Bearbeitung. Eine deaktivierte Anmeldung oder Eingangsbestätigung allein bestätigt keine abgeschlossene Löschung."
+        ]
+      },
+      {
+        "id": "request-deadline",
+        "title": "Wann du eine Antwort erhältst",
+        "paragraphs": [
+          "Wir antworten ohne unnötige Verzögerung innerhalb eines Kalendermonats nach Eingang über die ergriffenen Maßnahmen. Die Verifizierung startet diese Frist nicht neu. Erfordern Umfang oder Anzahl der Anfragen bis zu zwei zusätzliche Monate, informieren wir dich mit Gründen innerhalb des ersten Monats. Können wir nicht tätig werden, erläutern wir die Gründe sowie Beschwerde- und gerichtliche Rechtsschutzmöglichkeiten. Du kannst dich bei der Informations- und Datenschutzbehörde des Kosovo beschweren."
+        ]
+      },
+      {
+        "id": "sensitive-warning",
+        "title": "Nur notwendige Angaben senden",
+        "paragraphs": [
+          "Sende keine Passwörter, SMS-/OTP-Codes, Fotos von Ausweisdokumenten, Zahlungskartennummern oder privaten Daten anderer Personen per E-Mail. Die Kontoprüfung erfolgt gesondert. Die Deinstallation einer App löscht das Konto nicht."
+        ]
+      }
+    ],
+    "button": "E-Mail-Anfrage vorbereiten",
+    "subject": "PREJ — Antrag auf Konto- und Datenlöschung",
+    "body": "An PREJ SH.P.K.\n\nVerwendete App: [PREJ Taxi Rider / PREJ Taxi Driver / beide]\nTelefonnummer des Kontos: [deine Nummer]\nAnfrage: [mein gemeinsames PREJ-Konto und zugehörige Daten in beiden Apps löschen / eine Anfrage zu bestimmten Daten beschreiben]\n\nBitte erläutern Sie die Identitätsprüfung und Bearbeitungsschritte.",
+    "sendExplanation": "Die Schaltfläche öffnet einen Entwurf in deiner E-Mail-App. Prüfe und sende ihn selbst. Diese Seite sendet die E-Mail nicht und bestätigt keine Löschung.",
+    "manualTitle": "Wenn sich deine E-Mail-App nicht öffnet",
+    "manualText": "Kopiere Adresse und Vorlage unten in Gmail oder einen anderen E-Mail-Dienst. Fülle die Klammern aus und sende die Nachricht selbst. Eine PREJ-Anmeldung ist nicht erforderlich."
+  },
+  "support": {
+    "nav": "Hilfe",
+    "title": "Hilfe zu PREJ-Apps",
+    "intro": "Unterstützung für PREJ Taxi Rider und PREJ Taxi Driver von PREJ SH.P.K.",
+    "sections": [
+      {
+        "id": "apps",
+        "title": "Die passende App wählen",
+        "paragraphs": [
+          "Mit PREJ Taxi Rider können Fahrgäste Fahrten anfragen und verfolgen. PREJ Taxi Driver ermöglicht Fahrern mit aktiviertem Zugang die Verwaltung von Angeboten und Fahrten. Die Verfügbarkeit hängt von teilnehmenden Beförderungsanbietern und dem in der App angezeigten Dienst ab."
+        ]
+      },
+      {
+        "id": "help",
+        "title": "Support kontaktieren",
+        "paragraphs": [
+          "Schreibe an ferizixhevdet@gmail.com mit App-Name und Version, Gerätemodell, ungefährer Uhrzeit und kurzer Problembeschreibung. Gib gegebenenfalls die Fahrtreferenz an. Entferne Namen, Telefonnummern, genaue Adressen und Zahlungsdetails anderer Personen aus Screenshots.",
+          "Sende niemals Passwörter oder Bestätigungscodes. Für Auskunft, Berichtigung oder Löschung nutze die Seiten Datenschutz und Kontolöschung. Diese Supportadresse ist kein Notdienst. Wende dich bei unmittelbarem Hilfebedarf an den zuständigen örtlichen Notdienst."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "Fahrpreis und Zahlung",
+        "paragraphs": [
+          "Prüfe den angezeigten Fahrpreis und die Zahlungsart vor der Fahrtbestätigung. Der aktuelle Dienst verwendet Barzahlung an den Beförderungsanbieter; die Apps bieten keine Kartenzahlung oder Wallet. Kontaktiere den Support mit der Fahrtreferenz, wenn Fahrpreis oder Zahlungsstatus geklärt werden müssen."
+        ]
+      },
+      {
+        "id": "location-help",
+        "title": "Standort und Benachrichtigungen",
+        "paragraphs": [
+          "In Rider kannst du die Abholadresse manuell auswählen. Driver benötigt den Standort, solange du online oder auf einer Fahrt bist. Prüfe Berechtigungen und Akku-Einstellungen, wenn Aktualisierungen ausbleiben. Gehe offline oder beende deine Schicht am Arbeitsende. Netzwerk- und Gerätebeschränkungen können Karten-, Ankunfts- und Benachrichtigungsinformationen beeinflussen."
+        ]
+      },
+      {
+        "id": "demo",
+        "title": "Demonstrationszugang",
+        "paragraphs": [
+          "Ausdrücklich als Demo gekennzeichnete Ansichten und Konten verwenden synthetische Fahrten und Daten. Eine Demo bestellt keine Beförderung, führt keine Zahlung aus und belegt keine Fahrer-Verfügbarkeit. Nutze für eine echte Fahrt den normalen Dienst."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "nav": "Nutzungsbedingungen",
+    "title": "Nutzungsbedingungen",
+    "intro": "Bedingungen für PREJ Taxi Rider und PREJ Taxi Driver von PREJ SH.P.K., Mitrovicë, Kosovo.",
+    "sections": [
+      {
+        "id": "service",
+        "title": "Apps und Beförderung",
+        "paragraphs": [
+          "Diese Bedingungen gelten ab Veröffentlichung für die Nutzung der PREJ-Apps. Rider unterstützt Fahrtanfrage und Fahrtverfolgung; Driver unterstützt berechtigte Fahrer bei Angeboten und Fahrten. PREJ stellt die Software bereit. Prüfe den angegebenen Beförderungsanbieter und die Fahrtinformationen. Diese Bedingungen ersetzen dessen geltende Beförderungsbedingungen nicht und begründen kein gesondertes versprochenes Beförderungsverhältnis."
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Dein Konto",
+        "paragraphs": [
+          "Verwende zutreffende Angaben und eine Telefonnummer, zu deren Nutzung du berechtigt bist. Halte Zugang und Bestätigungscodes geheim. Gib dich nicht als andere Person aus, teile Zugänge nicht missbräuchlich, reiche keine falschen Dokumente ein und missbrauche keine fremden Daten. Der Driver-Zugang erfordert die entsprechende Freigabe und Berechtigung; ein Konto allein ist keine Beförderungslizenz."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "Buchungen, Fahrpreise und Barzahlung",
+        "paragraphs": [
+          "Prüfe Abholort, Ziel, angezeigten Preis und Zahlungsart vor der Bestätigung. Der Dienst verwendet derzeit Barzahlung an den Beförderungsanbieter. Kartenzahlung und Wallet werden nicht angeboten. Beachte den Status in der App; eine Anfrage garantiert nicht die Annahme durch einen Fahrer.",
+          "Diese Bedingungen führen kein Abonnement, keine Stornogebühr und kein zusätzliches Entgelt ein. Wende dich bei strittigen Beträgen oder falschem Zahlungsstatus mit der Fahrtreferenz an PREJ und den jeweiligen Beförderungsanbieter. Ein in der App gezeigtes Dokument weist allein noch nicht nach, dass es ein steuerlich anerkannter Beleg ist."
+        ]
+      },
+      {
+        "id": "safety",
+        "title": "Sichere und rechtmäßige Nutzung",
+        "paragraphs": [
+          "Nutze die Apps rechtmäßig und respektvoll. Störe den Dienst nicht und versuche keinen unberechtigten Zugriff. Fahrer müssen Verkehrsregeln, Beförderungspflichten und sicheres Fahren beachten. Bediene das Telefon nur, wenn dies sicher und erlaubt ist. Routen- und Ankunftsschätzungen dienen der Orientierung und haben keinen Vorrang vor Beschilderung oder Straßenverhältnissen."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "Verfügbarkeit und Zugangsbeschränkungen",
+        "paragraphs": [
+          "Der Dienst hängt von teilnehmenden Anbietern, Verbindung und Geräteberechtigungen ab. Karten-, Routen- und Ankunftsinformationen können sich ändern. Diese Seite verspricht weder bestimmte bediente Städte noch Betriebszeiten oder unterbrechungsfreie Verfügbarkeit.",
+          "Der Zugang kann bei Sicherheitsbedarf, Missbrauch oder entfallender Fahrerberechtigung eingeschränkt werden. Kontaktiere den Support für eine Erklärung oder Überprüfung. Deinstallation schließt das Konto nicht; nutze das Verfahren zur Kontolöschung. Eine Kontoschließung beseitigt keine rechtmäßig fortbestehenden Pflichten."
+        ]
+      },
+      {
+        "id": "demo",
+        "title": "Demo und echter Dienst sind getrennt",
+        "paragraphs": [
+          "Ein ausdrücklich als Demo gekennzeichneter Bereich verwendet synthetische Konten und Fahrten zur Demonstration. Er erstellt keine echten Buchungen, führt keine Zahlungen aus und zeigt keine tatsächliche Fahrer-Verfügbarkeit an. Trage keine echten Fahrgastdaten in Demonstrationsmaterial ein."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Datenschutz, Fragen und Änderungen",
+        "paragraphs": [
+          "Die Datenschutzerklärung erläutert die Verarbeitung personenbezogener Daten und deine Rechte. Für Fragen oder Beschwerden zum Dienst erreichst du uns unter ferizixhevdet@gmail.com. Diese Bedingungen schließen keine Rechte oder Rechtsbehelfe aus, die das geltende Verbraucher-, Beförderungs- oder Datenschutzrecht zwingend vorsieht.",
+          "Wesentliche Änderungen werden auf dieser Seite und nötigenfalls über den Dienst erläutert. Das Aktualisierungsdatum kennzeichnet die Version. Änderungen beseitigen keine bereits bestehenden Rechte."
+        ]
+      }
+    ]
+  }
+}
