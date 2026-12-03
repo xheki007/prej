@@ -44,7 +44,7 @@
 
 - [x] Map source-confirmed data types, sharing and location modes to the actual app behavior.
 - [x] Record unresolved retention, erasure execution, SDK/provider and hosting decisions without claiming completion.
-- [ ] Prepare concrete final policy changes for owner review, then obtain only the missing decisions. Proposal and draft prepared; owner asked about 30-day request handling and financial retention.
+- [ ] Prepare concrete final policy changes for owner review, then obtain only the missing decisions. Owner approved the separate operational deletion target of 30 days after verification; Kosovo financial retention rules were checked on 16.11.2026. Local SQ/EN/DE drafts now distinguish the legal response deadline of one calendar month from receipt, which verification does not restart. Final erasure implementation, other retention categories and production providers remain unverified.
 - [ ] Publish only the authorized factual pages and verify HTTP content from the live domain.
 
 ### Task 3: Store packet and native integration
